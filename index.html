@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chung Aro Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one narrow reading column; the case study is a row of connected blocks, like bricks snapping together. */
+:root{--paper:#f3f5f9;--card:#ffffff;--ink:#131c33;--muted:#55607a;--line:#d5dbe8;--accent:#1e4fd6;--brick:#e9a100;
+--display:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#0f1524;--card:#182036;--ink:#e9edf7;--muted:#9aa5bf;--line:#2b3654;--accent:#7ea2ff;--brick:#f4bb3a}}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#0f1524;--card:#182036;--ink:#e9edf7;--muted:#9aa5bf;--line:#2b3654;--accent:#7ea2ff;--brick:#f4bb3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem;display:flex;flex-direction:column;gap:3.25rem}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:1.6rem}
+p{margin:0;max-width:65ch}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--brick);outline-offset:3px;border-radius:4px}
+section{display:flex;flex-direction:column;gap:1rem}
+.label{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.note{font-size:.8rem;color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:.15rem .5rem;display:inline-block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.intro{gap:1.1rem}
+.intro h1{font-size:clamp(2.4rem,9vw,3.6rem);font-weight:700}
+.intro .role{font-family:var(--display);font-size:1.3rem;font-weight:500;color:var(--accent)}
+.studs{display:flex;gap:.4rem}
+.studs span{width:1.1rem;height:1.1rem;border-radius:50%;background:var(--brick)}
+.studs span:nth-child(2){background:var(--accent)}
+.studs span:nth-child(3){background:var(--ink)}
+</style>
+<section class="intro">
+  <div class="studs" aria-hidden="true"><span></span><span></span><span></span></div>
+  <h1>Chung Aro</h1>
+  <p class="role">AI automation and workflow builder</p>
+  <p>I map how a team really works, then build the system that runs it. My tools are Zapier, monday.com and AI. Watching a workflow come together piece by piece feels like building with Lego, and I like handing people something they can see and trust.</p>
+  <p class="label">Snohomish County, Washington</p>
+</section>
+
+<style>
+.case{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.5rem 1.25rem;gap:1.5rem}
+.case h3{font-size:1.15rem}
+.part{display:flex;flex-direction:column;gap:.6rem}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}
+.flow li{position:relative;background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:.9rem .7rem .7rem;font-size:.9rem;line-height:1.35}
+.flow li::before{content:"";position:absolute;top:-9px;left:.7rem;width:1.4rem;height:7px;border-radius:4px 4px 0 0;background:var(--ink)}
+.flow li:nth-child(2){border-color:var(--brick)}.flow li:nth-child(2)::before{background:var(--brick)}
+.flow li:nth-child(3),.flow li:nth-child(4){border-color:var(--accent)}.flow li:nth-child(3)::before,.flow li:nth-child(4)::before{background:var(--accent)}
+.flow b{display:block;font-family:var(--display);font-size:1rem}
+@media (max-width:640px){.flow{grid-template-columns:1fr 1fr;row-gap:1rem}}
+.nums{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.nums div{border-top:3px solid var(--ink);padding-top:.5rem}
+.nums dt{font-family:var(--display);font-size:1.9rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.nums dd{margin:.3rem 0 0;font-size:.85rem;color:var(--muted);line-height:1.35}
+@media (max-width:640px){.nums{grid-template-columns:1fr 1fr;row-gap:1rem}}
+.built{margin:0;padding-left:1.15rem;display:flex;flex-direction:column;gap:.45rem}
+.tracker{border:1px solid var(--line);border-radius:10px;padding:1rem;display:flex;flex-direction:column;gap:.8rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;font-size:.82rem;font-weight:600}
+.steps div{display:flex;flex-direction:column;gap:.4rem}
+.steps i{height:8px;border-radius:4px;background:var(--line)}
+.steps .done i{background:var(--accent)}
+.steps .now i{background:var(--brick)}
+.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.6rem}
+.results div{border-left:4px solid var(--brick);padding:.2rem 0 .2rem .75rem;font-size:.95rem}
+</style>
+<section>
+  <p class="label">Case study</p>
+  <h2>A lead-to-close operating system for a real estate team</h2>
+  <div class="case">
+    <div class="part">
+      <h3>The problem</h3>
+      <p>Agents tracked each client by memory and habit. Nobody could say for certain which steps were finished, who had done them, or what came next.</p>
+    </div>
+
+    <dl class="nums">
+      <div><dt>5</dt><dd>transaction phases on one board</dd></div>
+      <div><dt>30</dt><dd>board automations</dd></div>
+      <div><dt>3</dt><dd>linked boards</dd></div>
+      <div><dt>40+</dt><dd>contract fields captured by one form</dd></div>
+    </dl>
+
+    <div class="part">
+      <h3>How it works</h3>
+      <ol class="flow">
+        <li><b>Sierra CRM</b>An agent tags a lead.</li>
+        <li><b>Cron job</b>A scheduled check finds the tag and creates the client on the board, without duplicates.</li>
+        <li><b>monday.com</b>The client gets the buyer or seller checklist for its phase.</li>
+        <li><b>Zapier</b>An agent marks a step Send, and the branded email goes to the client.</li>
+      </ol>
+    </div>
+
+    <div class="part">
+      <h3>What I built</h3>
+      <ul class="built">
+        <li><strong>One transaction board.</strong> Every client moves through Pre-Contract, Active, Mutual, Closed and Archived, with an agent owner, an operations owner and an at-risk flag.</li>
+        <li><strong>Buyer and seller checklists.</strong> Each stage has its own template of tagged steps, such as calls, emails, client videos, paperwork and listing prep, copied onto every new client.</li>
+        <li><strong>Send-from-the-board emails.</strong> Zapier holds the email templates. Setting a step to Send fills the template with board and CRM data and delivers it in the team's branding, with a visual milestone tracker.</li>
+        <li><strong>A mutual acceptance intake form.</strong> One form captures the contract dates, including inspection, appraisal, financing, earnest money and closing, then writes them to the transaction and reports any errors.</li>
+        <li><strong>A partner directory.</strong> Lenders, title, escrow and cooperating agents live on their own board and link to each deal, so emails reach and copy the right people.</li>
+      </ul>
+      <div class="tracker">
+        <span class="note">Illustration of the tracker idea, not the client's email</span>
+        <div class="steps">
+          <div class="done"><i></i>Active</div>
+          <div class="now"><i></i>Mutual</div>
+          <div><i></i>Closed</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="part">
+      <h3>What changed</h3>
+      <div class="results">
+        <div>No more guessing whether a step was completed.</div>
+        <div>One board shows what is in progress, done and coming up.</div>
+        <div>Everyone can see who handled each step.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.chips li{border:1.5px solid var(--ink);border-radius:6px;padding:.3rem .7rem;font-size:.92rem;font-weight:500;background:var(--card)}
+</style>
+<section>
+  <p class="label">Skills</p>
+  <h2>What I work with</h2>
+  <ul class="chips">
+    <li>Zapier</li><li>monday.com</li><li>Sierra Interactive CRM</li><li>Cron jobs</li><li>Forms and formulas</li><li>Workflow mapping</li><li>AI-assisted building</li><li>Branded email design</li><li>Business administration</li>
+  </ul>
+  <p>Self-taught in automation, and finishing a degree in Business Administration.</p>
+</section>
+
+<section>
+  <p class="label">Next</p>
+  <h2>What I'm looking for</h2>
+  <p>Implementation, onboarding and automation roles where I help people adopt a tool and build their workflows with them. I'm drawn to startups with a mission in health or ministry, and I work well remotely.</p>
+</section>
+
+<style>
+.contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem;align-items:baseline}
+.contact dt{font-weight:600}
+.contact dd{margin:0;overflow-wrap:anywhere}
+</style>
+<section class="contact">
+  <p class="label">Contact</p>
+  <h2>Get in touch</h2>
+  <dl>
+    <dt>Email</dt><dd><a href="mailto:chung.aro527@gmail.com">chung.aro527@gmail.com</a></dd>
+    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/chungaro">linkedin.com/in/chungaro</a></dd>
+  </dl>
+</section>
+
+</main>
+</body>
+</html>
