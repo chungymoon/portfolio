@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chung Aro Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: one calm column on warm cream, hairline rules instead of boxes, a single sage band for the case study. Light only, by choice. */
 :root{color-scheme:light;--cream:#fffbf5;--sand:#eee4db;--sage:#b4ba8f;--sage-deep:#566040;--tan:#c2a492;--ink:#0e1318;--muted:#5d5f58;
---display:"Hanken Grotesk","Avenir Next","Helvetica Neue",Arial,sans-serif;--body:"Hanken Grotesk","Avenir Next","Helvetica Neue",Arial,sans-serif}
+--display:"Hanken Grotesk","Avenir Next","Helvetica Neue",Arial,sans-serif;--body:"Hanken Grotesk","Avenir Next","Helvetica Neue",Arial,sans-serif;--mono:"JetBrains Mono","SF Mono",Menlo,Consolas,monospace}
 *{box-sizing:border-box}
 html{background:var(--cream)}
 body{margin:0;background:var(--cream);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
@@ -19,7 +19,7 @@ h2{font-size:clamp(1.6rem,4vw,2.1rem)}
 p{margin:0;max-width:60ch}
 a{color:inherit;text-decoration-color:var(--tan);text-underline-offset:.25em}
 a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
-.label{font:500 1rem/1.4 var(--body);color:var(--sage-deep)}
+.label{font:500 .85rem/1.4 var(--mono);color:var(--sage-deep)}
 .block{padding-top:4.5rem;padding-bottom:4.5rem;display:flex;flex-direction:column;gap:2rem}
 .rule{border:0;border-top:1px solid var(--tan);opacity:.55;margin:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -30,7 +30,7 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
 <style>
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding-top:1.75rem;padding-bottom:1.75rem}
 .top .mark{font-weight:600;font-size:1.05rem;letter-spacing:-.01em}
-.top nav{display:flex;gap:1.5rem;font-size:.95rem}
+.top nav{display:flex;gap:1.5rem;font:400 .85rem/1.4 var(--mono)}
 </style>
 <header class="wrap top">
   <span class="mark">Chung Aro</span>
@@ -41,6 +41,10 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
 </header>
 
 <style>
+.herobg{position:relative}
+.herobg::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(86,96,64,.28) 1px,transparent 1.5px);background-size:22px 22px;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+.herobg > *{position:relative}
+.hero .words > *{background:var(--cream);box-shadow:0 0 0 .4rem var(--cream);width:fit-content}
 .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:3.5rem;align-items:center;padding-top:3.5rem;padding-bottom:5.5rem}
 .hero .words{display:flex;flex-direction:column;gap:1.5rem}
 .hero h1{font-size:clamp(2.75rem,8vw,4.5rem);letter-spacing:-.035em;line-height:1.05}
@@ -50,6 +54,7 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
 .arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 @media (max-width:700px){.hero{grid-template-columns:1fr;gap:2.5rem;padding-top:1.5rem}.arch{justify-self:start;max-width:13rem;order:-1}}
 </style>
+<div class="herobg">
 <section class="wrap hero">
   <div class="words">
     <p class="label">AI automation and workflow builder</p>
@@ -63,6 +68,7 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
     <img src="https://github.com/chungymoon.png?size=600" alt="Portrait of Chung Aro" onerror="this.remove()">
   </div>
 </section>
+</div>
 
 <style>
 .band{background:var(--sage)}
@@ -70,7 +76,7 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
 .band .block{gap:2.25rem}
 .band .problem{font-size:1.2rem;line-height:1.55}
 .nums{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;border-top:1px solid var(--ink);padding-top:1.75rem}
-.nums dt{font-weight:500;font-size:clamp(2.4rem,6vw,3rem);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.nums dt{font:500 clamp(2.2rem,6vw,2.8rem)/1 var(--mono);letter-spacing:-.04em}
 .nums dd{margin:.5rem 0 0;font-size:.95rem;line-height:1.4}
 @media (max-width:700px){.nums{grid-template-columns:1fr 1fr;row-gap:2rem}}
 </style>
@@ -89,20 +95,36 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
 </section>
 
 <style>
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;counter-reset:step}
-.flow li{counter-increment:step;border-top:1px solid var(--tan);padding-top:1.1rem;display:flex;flex-direction:column;gap:.5rem;font-size:1rem;line-height:1.55}
-.flow li::before{content:counter(step);font:600 .95rem/1 var(--body);color:var(--sage-deep)}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);counter-reset:step}
+.flow li{counter-increment:step;position:relative;padding:1.75rem 1.5rem 0 0;display:flex;flex-direction:column;gap:.5rem;font-size:1rem;line-height:1.55}
+.flow li::before{content:"";position:absolute;top:5px;left:0;right:0;border-top:1px solid var(--sage-deep)}
+.flow li:last-child::before{right:auto;width:0}
+.flow li::after{content:"";position:absolute;top:0;left:0;width:11px;height:11px;border-radius:50%;background:var(--cream);border:2px solid var(--sage-deep)}
+.flow li:last-child::after{background:var(--sage-deep)}
+.flow .kind{font:500 .75rem/1 var(--mono);color:var(--sage-deep);background:var(--sand);border-radius:4px;padding:.3rem .45rem;width:fit-content}
 .flow b{font-weight:600;font-size:1.15rem;line-height:1.25;letter-spacing:-.01em}
-@media (max-width:700px){.flow{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){.flow{grid-template-columns:1fr;gap:1.5rem}.flow li{padding:0 0 0 1.75rem}.flow li::before{top:0;bottom:-1.5rem;left:5px;right:auto;border-top:0;border-left:1px solid var(--sage-deep)}.flow li:last-child::before{display:none}.flow li::after{top:2px}}
+.rules{margin:0;background:var(--ink);color:var(--cream);border-radius:.75rem;padding:1.5rem;font:400 .9rem/1.9 var(--mono);overflow-x:auto;white-space:pre}
+.rules .k{color:var(--sage)}
+.rules .c{color:var(--tan)}
+.cap{font-size:.85rem;color:var(--muted)}
 </style>
 <section class="wrap block">
   <h2>How it works</h2>
   <ol class="flow">
-    <li><b>Sierra CRM</b>An agent tags a lead.</li>
-    <li><b>Cron job</b>A scheduled check finds the tag and creates the client on the board, without duplicates.</li>
-    <li><b>monday.com</b>The client gets the buyer or seller checklist for its phase.</li>
-    <li><b>Zapier</b>An agent marks a step Send, and the branded email goes to the client.</li>
+    <li><span class="kind">trigger</span><b>Sierra CRM</b>An agent tags a lead.</li>
+    <li><span class="kind">schedule</span><b>Cron job</b>A scheduled check finds the tag and creates the client on the board, without duplicates.</li>
+    <li><span class="kind">action</span><b>monday.com</b>The client gets the buyer or seller checklist for its phase.</li>
+    <li><span class="kind">action</span><b>Zapier</b>An agent marks a step Send, and the branded email goes to the client.</li>
   </ol>
+  <pre class="rules" aria-label="The automation logic in plain steps"><span class="k">when</span>  lead is tagged             <span class="c"># Sierra CRM</span>
+<span class="k">every</span> scheduled run              <span class="c"># cron job</span>
+  <span class="k">if</span>  lead not on board yet
+<span class="k">then</span>  create client + checklist  <span class="c"># monday.com</span>
+
+<span class="k">when</span>  step status = Send
+<span class="k">then</span>  send branded email         <span class="c"># Zapier</span></pre>
+  <p class="cap">The logic in plain steps, not the production code.</p>
 </section>
 
 <div class="wrap"><hr class="rule"></div>
@@ -116,7 +138,7 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
 @media (max-width:700px){.built div{grid-template-columns:1fr;gap:.5rem}}
 .tracker{background:var(--sand);border-radius:1.25rem;padding:1.75rem;display:flex;flex-direction:column;gap:1.25rem;max-width:34rem}
 .tracker .note{font-size:.85rem;color:var(--muted)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;font-size:.9rem;font-weight:400}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;font:500 .8rem/1.3 var(--mono)}
 .steps div{display:flex;flex-direction:column;gap:.6rem}
 .steps i{height:6px;border-radius:3px;background:var(--cream)}
 .steps .done i{background:var(--sage-deep)}
@@ -163,7 +185,7 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
 .two > div{display:flex;flex-direction:column;gap:1.25rem}
 
 .chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
-.chips li{background:var(--cream);border-radius:999px;padding:.35rem 1rem;font-size:.95rem;font-weight:400}
+.chips li{background:var(--cream);border-radius:6px;padding:.4rem .7rem;font:400 .82rem/1.3 var(--mono)}
 @media (max-width:700px){.two{grid-template-columns:1fr;gap:3rem}}
 </style>
 <section class="soft">
