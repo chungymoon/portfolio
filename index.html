@@ -5,35 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chung Aro Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: one calm column on warm cream, hairline rules instead of boxes, a single sage band for the case study. Light only, by choice. */
-:root{color-scheme:light;--cream:#fffbf5;--sand:#eee4db;--sage:#b4ba8f;--sage-deep:#566040;--tan:#c2a492;--ink:#0e1318;--muted:#5d5f58;
---display:"Hanken Grotesk","Avenir Next","Helvetica Neue",Arial,sans-serif;--body:"Hanken Grotesk","Avenir Next","Helvetica Neue",Arial,sans-serif;--mono:"JetBrains Mono","SF Mono",Menlo,Consolas,monospace}
+/* Layout idea: a night sky with one stream of light running through it, the way a lead runs through the pipeline. A giant serif wordmark is the single flourish; everything else is quiet. Dark only, by choice. */
+:root{color-scheme:dark;--night:#0a0d10;--panel:#12171c;--text:#dee2e6;--bright:#fffbf5;--sage:#b9d19a;--rose:#d98c93;--line:rgba(255,255,255,.12);--dim:rgba(255,255,255,.62);
+--serif:"Instrument Serif","Cormorant Garamond",Georgia,serif;--sans:"Hanken Grotesk","Avenir Next","Helvetica Neue",Arial,sans-serif;--mono:"JetBrains Mono","SF Mono",Menlo,Consolas,monospace}
 *{box-sizing:border-box}
-html{background:var(--cream)}
-body{margin:0;background:var(--cream);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
-.wrap{max-width:60rem;margin:0 auto;padding:0 1.5rem}
-h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.15;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h2{font-size:clamp(1.6rem,4vw,2.1rem)}
-p{margin:0;max-width:60ch}
-a{color:inherit;text-decoration-color:var(--tan);text-underline-offset:.25em}
-a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
-.label{font:500 .85rem/1.4 var(--mono);color:var(--sage-deep)}
-.block{padding-top:4.5rem;padding-bottom:4.5rem;display:flex;flex-direction:column;gap:2rem}
-.rule{border:0;border-top:1px solid var(--tan);opacity:.55;margin:0}
+html{background:var(--night)}
+body{margin:0;background:var(--night);color:var(--text);font:400 1.0625rem/1.65 var(--sans)}
+.wrap{max-width:62rem;margin:0 auto;padding-left:1.5rem;padding-right:1.5rem}
+h1,h2,h3{margin:0;font-family:var(--sans);font-weight:600;line-height:1.1;letter-spacing:-.025em;color:var(--bright);text-wrap:balance}
+h2{font-size:clamp(1.7rem,4.5vw,2.4rem);text-shadow:0 0 28px rgba(255,251,245,.28)}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-decoration-color:var(--rose);text-underline-offset:.25em}
+a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offset:4px}
+.tag{font:500 .8rem/1.4 var(--mono);color:var(--sage)}
+.block{padding-top:5rem;padding-bottom:5rem;display:flex;flex-direction:column;gap:2rem}
+.rule{border:0;border-top:1px solid var(--line);margin:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding-top:1.75rem;padding-bottom:1.75rem}
-.top .mark{font-weight:600;font-size:1.05rem;letter-spacing:-.01em}
-.top nav{display:flex;gap:1.5rem;font:400 .85rem/1.4 var(--mono)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.25rem;padding-bottom:1.25rem;font:400 .78rem/1.4 var(--mono);color:var(--dim)}
+.top nav{display:flex;gap:.6rem}
+.top nav a{text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:.25rem .6rem;color:var(--text)}
+.top nav a:hover{border-color:var(--sage)}
 </style>
 <header class="wrap top">
-  <span class="mark">Chung Aro</span>
+  <span>Greater Seattle, Washington</span>
   <nav aria-label="Contact links">
     <a href="https://www.linkedin.com/in/chungaro">LinkedIn</a>
     <a href="#contact">Contact</a>
@@ -41,73 +42,85 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
 </header>
 
 <style>
-.herobg{position:relative}
-.herobg::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(86,96,64,.28) 1px,transparent 1.5px);background-size:22px 22px;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
-.herobg > *{position:relative}
-.hero .words > *{background:var(--cream);box-shadow:0 0 0 .4rem var(--cream);width:fit-content}
-.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:3.5rem;align-items:center;padding-top:3.5rem;padding-bottom:5.5rem}
-.hero .words{display:flex;flex-direction:column;gap:1.5rem}
-.hero h1{font-size:clamp(2.75rem,8vw,4.5rem);letter-spacing:-.035em;line-height:1.05}
-.hero .lead{font-size:1.35rem;line-height:1.45;font-weight:500;letter-spacing:-.01em}
-.arch{position:relative;aspect-ratio:3/4;max-width:19rem;width:100%;justify-self:end;border-radius:999px 999px 0 0;background:var(--sand);overflow:hidden;display:grid;place-items:center}
-.arch span{font-weight:500;font-size:3.5rem;color:var(--tan);letter-spacing:-.02em}
-.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-@media (max-width:700px){.hero{grid-template-columns:1fr;gap:2.5rem;padding-top:1.5rem}.arch{justify-self:start;max-width:13rem;order:-1}}
+.hero{position:relative;overflow:hidden;text-align:center}
+.hero h1{font:italic 400 clamp(4.2rem,19vw,14rem)/.85 var(--serif);letter-spacing:-.02em;color:var(--rose);padding:1rem 1rem 0;white-space:nowrap}
+.hero .say{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:1.25rem;padding-top:2.5rem}
+.hero .lead{font:600 clamp(1.7rem,5vw,2.9rem)/1.1 var(--sans);letter-spacing:-.03em;color:var(--bright);max-width:17ch;text-shadow:0 0 30px rgba(255,251,245,.45);text-wrap:balance}
+.hero .sub{max-width:44ch;color:var(--text)}
+.bar{display:flex;align-items:center;max-width:100%;background:rgba(18,23,28,.85);border:1px solid var(--line);border-radius:10px;font:400 .9rem/1 var(--mono);overflow:hidden}
+.bar span{padding:.9rem 1rem;overflow-wrap:anywhere;text-align:left}
+.bar button{font:500 .8rem/1 var(--mono);color:var(--night);background:var(--sage);border:0;padding:.95rem 1rem;cursor:pointer;align-self:stretch}
+#stream{display:block;width:100%;height:clamp(13rem,34vw,22rem);margin-top:-2rem}
 </style>
-<div class="herobg">
-<section class="wrap hero">
-  <div class="words">
-    <p class="label">AI automation and workflow builder</p>
-    <h1>Chung Aro</h1>
-    <p class="lead">I map how a team really works, then build the system that runs it.</p>
-    <p>My tools are Zapier, monday.com and AI. Watching a workflow come together piece by piece feels like building with Lego, and I like handing people something they can see and trust.</p>
-    <p class="label">Greater Seattle, Washington</p>
+<section class="hero">
+  <h1>Chung Aro</h1>
+  <div class="wrap say">
+    <p class="tag">AI automation and workflow builder</p>
+    <p class="lead">I build the systems that run a team's work.</p>
+    <p class="sub">I map how a team really works, then turn it into something they can see and trust, using Zapier, monday.com and AI.</p>
+    <div class="bar"><span id="mail">chung.aro527@gmail.com</span><button type="button" id="copy">Copy</button></div>
   </div>
-  <div class="arch">
-    <span aria-hidden="true">CA</span>
-    <img src="https://github.com/chungymoon.png?size=600" alt="Portrait of Chung Aro" onerror="this.remove()">
-  </div>
+  <canvas id="stream" aria-hidden="true"></canvas>
 </section>
-</div>
 
 <style>
-.band{background:var(--sage)}
-.band .label{color:var(--ink)}
-.band .block{gap:2.25rem}
-.band .problem{font-size:1.2rem;line-height:1.55}
-.nums{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;border-top:1px solid var(--ink);padding-top:1.75rem}
-.nums dt{font:500 clamp(2.2rem,6vw,2.8rem)/1 var(--mono);letter-spacing:-.04em}
-.nums dd{margin:.5rem 0 0;font-size:.95rem;line-height:1.4}
+.about{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:center}
+.arch{position:relative;aspect-ratio:3/4;width:13rem;border-radius:999px 999px 0 0;background:var(--panel);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;box-shadow:0 0 60px rgba(217,140,147,.18)}
+.arch span{font:italic 400 3.5rem/1 var(--serif);color:var(--rose)}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about .words{display:flex;flex-direction:column;gap:1.25rem}
+.about .big{font-size:1.3rem;line-height:1.5;color:var(--bright)}
+@media (max-width:700px){.about{grid-template-columns:1fr;gap:2rem}.arch{width:10rem}}
+</style>
+<section class="wrap block">
+  <div class="about">
+    <div class="arch">
+      <span aria-hidden="true">CA</span>
+      <img src="https://github.com/chungymoon.png?size=600" alt="Portrait of Chung Aro" onerror="this.remove()">
+    </div>
+    <div class="words">
+      <p class="big">Watching a workflow come together piece by piece feels like building with Lego. I like handing people something that works the first time they open it.</p>
+      <p>I'm self-taught in automation and finishing a degree in Business Administration. I'm looking for implementation, onboarding and automation roles where I help people adopt a tool and build their workflows with them, ideally at a startup with a mission in health or ministry.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><hr class="rule"></div>
+
+<style>
+.problem{font-size:1.2rem;line-height:1.55;color:var(--bright)}
+.nums{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.nums div{border-top:2px solid var(--sage);padding-top:1.1rem}
+.nums div:nth-child(even){border-top-color:var(--rose)}
+.nums dt{font:500 clamp(2.2rem,6vw,3rem)/1 var(--mono);letter-spacing:-.04em;color:var(--bright)}
+.nums dd{margin:.6rem 0 0;font-size:.95rem;line-height:1.4;color:var(--dim)}
 @media (max-width:700px){.nums{grid-template-columns:1fr 1fr;row-gap:2rem}}
 </style>
-<section class="band">
-  <div class="wrap block">
-    <p class="label">Case study</p>
-    <h2>A lead-to-close operating system for a real estate team</h2>
-    <p class="problem">Agents tracked each client by memory and habit. Nobody could say for certain which steps were finished, who had done them, or what came next.</p>
-    <dl class="nums">
-      <div><dt>5</dt><dd>transaction phases on one board</dd></div>
-      <div><dt>30</dt><dd>board automations</dd></div>
-      <div><dt>3</dt><dd>linked boards</dd></div>
-      <div><dt>40+</dt><dd>contract fields captured by one form</dd></div>
-    </dl>
-  </div>
+<section class="wrap block">
+  <p class="tag">Case study</p>
+  <h2>A lead-to-close operating system for a real estate team</h2>
+  <p class="problem">Agents tracked each client by memory and habit. Nobody could say for certain which steps were finished, who had done them, or what came next.</p>
+  <dl class="nums">
+    <div><dt>5</dt><dd>transaction phases on one board</dd></div>
+    <div><dt>30</dt><dd>board automations</dd></div>
+    <div><dt>3</dt><dd>linked boards</dd></div>
+    <div><dt>40+</dt><dd>contract fields captured by one form</dd></div>
+  </dl>
 </section>
 
 <style>
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);counter-reset:step}
-.flow li{counter-increment:step;position:relative;padding:1.75rem 1.5rem 0 0;display:flex;flex-direction:column;gap:.5rem;font-size:1rem;line-height:1.55}
-.flow li::before{content:"";position:absolute;top:5px;left:0;right:0;border-top:1px solid var(--sage-deep)}
-.flow li:last-child::before{right:auto;width:0}
-.flow li::after{content:"";position:absolute;top:0;left:0;width:11px;height:11px;border-radius:50%;background:var(--cream);border:2px solid var(--sage-deep)}
-.flow li:last-child::after{background:var(--sage-deep)}
-.flow .kind{font:500 .75rem/1 var(--mono);color:var(--sage-deep);background:var(--sand);border-radius:4px;padding:.3rem .45rem;width:fit-content}
-.flow b{font-weight:600;font-size:1.15rem;line-height:1.25;letter-spacing:-.01em}
-@media (max-width:700px){.flow{grid-template-columns:1fr;gap:1.5rem}.flow li{padding:0 0 0 1.75rem}.flow li::before{top:0;bottom:-1.5rem;left:5px;right:auto;border-top:0;border-left:1px solid var(--sage-deep)}.flow li:last-child::before{display:none}.flow li::after{top:2px}}
-.rules{margin:0;background:var(--ink);color:var(--cream);border-radius:.75rem;padding:1.5rem;font:400 .9rem/1.9 var(--mono);overflow-x:auto;white-space:pre}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.flow li{position:relative;padding:1.9rem 1.5rem 0 0;display:flex;flex-direction:column;gap:.5rem;font-size:1rem;line-height:1.55}
+.flow li::before{content:"";position:absolute;top:5px;left:0;right:0;height:1px;background:linear-gradient(90deg,var(--sage),var(--rose))}
+.flow li:last-child::before{display:none}
+.flow li::after{content:"";position:absolute;top:0;left:0;width:11px;height:11px;border-radius:50%;background:var(--bright);box-shadow:0 0 14px 3px rgba(255,251,245,.55)}
+.flow .kind{font:500 .75rem/1 var(--mono);color:var(--sage);border:1px solid var(--line);border-radius:4px;padding:.3rem .45rem;width:fit-content}
+.flow b{font-weight:600;font-size:1.15rem;line-height:1.25;letter-spacing:-.01em;color:var(--bright)}
+@media (max-width:700px){.flow{grid-template-columns:1fr;gap:1.5rem}.flow li{padding:0 0 0 1.9rem}.flow li::before{top:0;bottom:-1.5rem;left:5px;right:auto;width:1px;height:auto;background:linear-gradient(180deg,var(--sage),var(--rose))}.flow li::after{top:2px}}
+.rules{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.5rem;font:400 .9rem/1.9 var(--mono);overflow-x:auto;white-space:pre;color:var(--text)}
 .rules .k{color:var(--sage)}
-.rules .c{color:var(--tan)}
-.cap{font-size:.85rem;color:var(--muted)}
+.rules .c{color:var(--rose)}
+.cap{font-size:.85rem;color:var(--dim)}
 </style>
 <section class="wrap block">
   <h2>How it works</h2>
@@ -131,18 +144,17 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
 
 <style>
 .built{margin:0;display:flex;flex-direction:column}
-.built div{display:grid;grid-template-columns:16rem 1fr;gap:2rem;padding:1.5rem 0;border-bottom:1px solid var(--sand)}
+.built div{display:grid;grid-template-columns:16rem 1fr;gap:2rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
 .built div:first-child{padding-top:0}
-.built dt{font-weight:600;font-size:1.1rem;line-height:1.35;letter-spacing:-.01em}
+.built dt{font-weight:600;font-size:1.1rem;line-height:1.35;letter-spacing:-.01em;color:var(--bright)}
 .built dd{margin:0;max-width:52ch}
 @media (max-width:700px){.built div{grid-template-columns:1fr;gap:.5rem}}
-.tracker{background:var(--sand);border-radius:1.25rem;padding:1.75rem;display:flex;flex-direction:column;gap:1.25rem;max-width:34rem}
-.tracker .note{font-size:.85rem;color:var(--muted)}
+.tracker{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.5rem;display:flex;flex-direction:column;gap:1.1rem;max-width:34rem}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;font:500 .8rem/1.3 var(--mono)}
 .steps div{display:flex;flex-direction:column;gap:.6rem}
-.steps i{height:6px;border-radius:3px;background:var(--cream)}
-.steps .done i{background:var(--sage-deep)}
-.steps .now i{background:var(--sage)}
+.steps i{height:5px;border-radius:3px;background:rgba(255,255,255,.14)}
+.steps .done i{background:var(--sage)}
+.steps .now i{background:var(--rose);box-shadow:0 0 12px rgba(217,140,147,.7)}
 </style>
 <section class="wrap block">
   <h2>What I built</h2>
@@ -159,7 +171,7 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
       <div class="now"><i></i>Mutual</div>
       <div><i></i>Closed</div>
     </div>
-    <span class="note">An illustration of the milestone tracker idea, not the client's email.</span>
+    <span class="cap">An illustration of the milestone tracker idea, not the client's email.</span>
   </div>
 </section>
 
@@ -167,8 +179,10 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
 
 <style>
 .changed{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
-.changed li{font-weight:500;font-size:1.25rem;line-height:1.4;letter-spacing:-.01em;border-top:1px solid var(--tan);padding-top:1rem}
-@media (max-width:700px){.changed{grid-template-columns:1fr;gap:1.5rem}}
+.changed li{font-weight:500;font-size:1.25rem;line-height:1.4;letter-spacing:-.01em;color:var(--bright)}
+@media (max-width:700px){.changed{grid-template-columns:1fr;gap:1.25rem}}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.chips li{border:1px solid var(--line);border-radius:6px;padding:.4rem .7rem;font:400 .82rem/1.3 var(--mono)}
 </style>
 <section class="wrap block">
   <h2>What changed</h2>
@@ -179,40 +193,55 @@ a:focus-visible{outline:2px solid var(--sage-deep);outline-offset:4px}
   </ul>
 </section>
 
-<style>
-.soft{background:var(--sand)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
-.two > div{display:flex;flex-direction:column;gap:1.25rem}
+<div class="wrap"><hr class="rule"></div>
 
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
-.chips li{background:var(--cream);border-radius:6px;padding:.4rem .7rem;font:400 .82rem/1.3 var(--mono)}
-@media (max-width:700px){.two{grid-template-columns:1fr;gap:3rem}}
-</style>
-<section class="soft">
-  <div class="wrap block two">
-    <div>
-      <h2>What I work with</h2>
-      <ul class="chips">
-        <li>Zapier</li><li>monday.com</li><li>Sierra Interactive CRM</li><li>Cron jobs</li><li>Forms and formulas</li><li>Workflow mapping</li><li>AI-assisted building</li><li>Branded email design</li><li>Business administration</li>
-      </ul>
-      <p>Self-taught in automation, and finishing a degree in Business Administration.</p>
-    </div>
-    <div>
-      <h2>What I'm looking for</h2>
-      <p>Implementation, onboarding and automation roles where I help people adopt a tool and build their workflows with them. I'm drawn to startups with a mission in health or ministry, and I work well remotely.</p>
-    </div>
-  </div>
+<section class="wrap block">
+  <h2>What I work with</h2>
+  <ul class="chips">
+    <li>Zapier</li><li>monday.com</li><li>Sierra Interactive CRM</li><li>Cron jobs</li><li>Forms and formulas</li><li>Workflow mapping</li><li>AI-assisted building</li><li>Branded email design</li><li>Business administration</li>
+  </ul>
 </section>
 
 <style>
-.contact{align-items:flex-start;padding-bottom:6rem}
-.contact .mail{font-weight:500;font-size:clamp(1.35rem,5vw,2.1rem);line-height:1.2;letter-spacing:-.02em;overflow-wrap:anywhere}
+.contact{align-items:center;text-align:center;padding-bottom:6rem}
+.contact .hi{font:italic 400 clamp(3rem,12vw,7rem)/.95 var(--serif);color:var(--rose);letter-spacing:-.02em;text-shadow:none}
+.contact .mail{font-weight:500;font-size:clamp(1.2rem,4.5vw,1.9rem);letter-spacing:-.02em;color:var(--bright);overflow-wrap:anywhere}
 </style>
 <section class="wrap block contact" id="contact">
-  <h2>Let's talk</h2>
+  <h2 class="hi">Let's talk</h2>
   <a class="mail" href="mailto:chung.aro527@gmail.com">chung.aro527@gmail.com</a>
   <a href="https://www.linkedin.com/in/chungaro">linkedin.com/in/chungaro</a>
 </section>
 
+<script>
+(function(){
+  var b=document.getElementById('copy');
+  if(b)b.addEventListener('click',function(){
+    var t=document.getElementById('mail').textContent;
+    var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)};
+    try{navigator.clipboard.writeText(t).then(done,function(){b.textContent='Select it'})}catch(e){b.textContent='Select it'}
+  });
+  var c=document.getElementById('stream');if(!c||!c.getContext)return;
+  var x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,w,h,d=Math.min(window.devicePixelRatio||1,2),i;
+  var P=[],S=[];
+  for(i=0;i<900;i++)P.push({t:Math.random(),o:Math.random()-.5,s:.0005+Math.random()*.0011,r:Math.random()*1.5+.5});
+  for(i=0;i<150;i++)S.push({x:Math.random(),y:Math.random(),a:Math.random()*.45+.08});
+  function size(){w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0)}
+  function y(t){return h*.56+Math.sin(t*Math.PI*2.1+.5)*h*.2}
+  function draw(){
+    x.clearRect(0,0,w,h);
+    for(i=0;i<S.length;i++){x.fillStyle='rgba(255,251,245,'+S[i].a+')';x.fillRect(S[i].x*w,S[i].y*h,1,1)}
+    for(i=0;i<P.length;i++){var p=P[i],m=p.t,sp=p.o*h*.2*(.35+Math.abs(Math.sin(p.t*8+p.o*6)));
+      var r=Math.round(185+(217-185)*m),g=Math.round(209+(140-209)*m),bl=Math.round(154+(147-154)*m);
+      x.fillStyle='rgba('+r+','+g+','+bl+','+(.35+(1-Math.abs(p.o)*2)*.65)+')';
+      x.beginPath();x.arc(p.t*w,y(p.t)+sp,p.r,0,6.3);x.fill();
+      if(!still){p.t+=p.s;if(p.t>1)p.t=0}}
+    [.14,.38,.62,.86].forEach(function(t){var px=t*w,py=y(t),gr=x.createRadialGradient(px,py,0,px,py,28);
+      gr.addColorStop(0,'rgba(255,251,245,.95)');gr.addColorStop(.22,'rgba(255,251,245,.35)');gr.addColorStop(1,'rgba(255,251,245,0)');
+      x.fillStyle=gr;x.beginPath();x.arc(px,py,28,0,6.3);x.fill()});
+    if(!still)requestAnimationFrame(draw)}
+  size();draw();window.addEventListener('resize',function(){size();if(still)draw()});
+})();
+</script>
 </body>
 </html>
