@@ -22,7 +22,7 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
 .caps{font:600 .75rem/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase}
 .btn{display:inline-block;text-decoration:none;padding:.85rem 1.4rem;border-radius:3px;border:1px solid var(--spice);background:var(--spice);color:var(--paper)}
 .btn.ghost{background:transparent;color:var(--char);border-color:var(--char)}
-.block{padding-top:4.5rem;padding-bottom:4.5rem;display:flex;flex-direction:column;gap:2rem}
+.block{padding-top:3.5rem;padding-bottom:3.5rem;display:flex;flex-direction:column;gap:1.5rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -48,12 +48,12 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
 
 <style>
 .hero{background:var(--oat)}
-.hero .in{display:grid;grid-template-columns:1.2fr .8fr;gap:3.5rem;align-items:center;padding-top:4rem;padding-bottom:4rem}
+.hero .in{display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center;padding-top:3rem;padding-bottom:3rem}
 .hero .words{display:flex;flex-direction:column;gap:1.4rem;align-items:flex-start}
 .hero h1{font-size:clamp(2.1rem,5.2vw,3.25rem)}
 .hero .hi{color:var(--olive)}
 .hero .acts{display:flex;flex-wrap:wrap;gap:.75rem;padding-top:.5rem}
-.photo{position:relative;aspect-ratio:4/5;width:100%;max-width:22rem;justify-self:end;border-radius:6px;background:var(--paper);overflow:hidden;display:grid;place-items:center}
+.photo{position:relative;aspect-ratio:4/5;width:100%;max-width:19rem;justify-self:end;border-radius:6px;background:var(--paper);overflow:hidden;display:grid;place-items:center}
 .photo span{font:300 4rem/1 var(--serif);color:var(--olive)}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 @media (max-width:760px){.hero .in{grid-template-columns:1fr;gap:2.25rem;padding-top:2.5rem;padding-bottom:3rem}.photo{justify-self:start;max-width:14rem;order:-1}}
@@ -79,100 +79,100 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
 <p class="strip" style="max-width:none">Open to implementation, onboarding and automation roles. Based in Greater Seattle, happy to work remotely.</p>
 
 <style>
-.intro{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
-.intro .l{display:flex;flex-direction:column;gap:1rem}
-.intro .l p.caps{color:var(--olive)}
-.intro .r{font-size:1.2rem;line-height:1.6}
-@media (max-width:760px){.intro{grid-template-columns:1fr;gap:1.5rem}}
-.nums{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;border-top:1px solid var(--line);padding-top:2rem}
-.nums dt{font:300 clamp(2.4rem,6vw,3.25rem)/1 var(--serif)}
-.nums dd{margin:.6rem 0 0;font-size:.95rem;line-height:1.4;color:var(--stone)}
-@media (max-width:760px){.nums{grid-template-columns:1fr 1fr;row-gap:2rem}}
+.case{padding-top:4rem;padding-bottom:1.5rem;display:flex;flex-direction:column;gap:.75rem}
+.case .caps{color:var(--olive)}
+.case h2{font-size:clamp(1.9rem,4.5vw,2.6rem);max-width:32ch}
+.row{display:grid;grid-template-columns:13rem 1fr;gap:2rem;padding-top:2rem;padding-bottom:2rem;position:relative}
+.row::before{content:"";position:absolute;top:0;left:1.5rem;right:1.5rem;border-top:1px solid var(--line)}
+.row h3{font:400 1.3rem/1.3 var(--serif)}
+@media (max-width:760px){.row{grid-template-columns:1fr;gap:1rem}}
+.panel{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+.ba{display:grid;grid-template-columns:1fr 1fr}
+.ba > div{padding:1.5rem;display:flex;flex-direction:column;gap:.75rem}
+.ba .before{background:var(--oat)}
+.ba .caps{color:var(--olive)}
+.ba ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.ba li{padding-left:1.5rem;position:relative}
+.ba li::before{content:"";position:absolute;left:0;top:.5em;width:.7rem;height:.4rem;border-left:2px solid var(--spice);border-bottom:2px solid var(--spice);transform:rotate(-45deg)}
+@media (max-width:620px){.ba{grid-template-columns:1fr}}
+.nums{margin:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.nums div{padding:1.25rem 1.5rem;border-left:1px solid var(--line)}
+.nums div:first-child{border-left:0}
+.nums dt{font:300 2.4rem/1 var(--serif)}
+.nums dd{margin:.5rem 0 0;font-size:.92rem;line-height:1.4;color:var(--stone)}
+@media (max-width:620px){.nums{grid-template-columns:1fr 1fr}.nums div:nth-child(3){border-left:0}.nums div:nth-child(n+3){border-top:1px solid var(--line)}}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);counter-reset:step}
+.flow li{counter-increment:step;padding:1.25rem 1.5rem;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:.35rem;font-size:.97rem;line-height:1.5}
+.flow li:first-child{border-left:0}
+.flow li::before{content:"Step " counter(step);font:600 .75rem/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--spice)}
+.flow b{font:400 1.2rem/1.25 var(--serif)}
+@media (max-width:620px){.flow{grid-template-columns:1fr}.flow li{border-left:0;border-top:1px solid var(--line)}.flow li:first-child{border-top:0}}
+.built{margin:0}
+.built div{display:grid;grid-template-columns:14rem 1fr;gap:1.5rem;padding:1rem 1.5rem;border-top:1px solid var(--line)}
+.built div:first-child{border-top:0}
+.built dt{font-weight:600}
+.built dd{margin:0}
+@media (max-width:620px){.built div{grid-template-columns:1fr;gap:.2rem}}
+.endcase{border-top:1px solid var(--line);padding-bottom:2.5rem}
 </style>
-<section class="wrap block" id="work">
-  <div class="intro">
-    <div class="l">
-      <p class="caps">Case study</p>
-      <h2>A lead-to-close operating system for a real estate team</h2>
+<section class="wrap case" id="work">
+  <p class="caps">Case study</p>
+  <h2>A lead-to-close operating system for a real estate team</h2>
+</section>
+
+<section class="wrap row">
+  <h3>Before and after</h3>
+  <div class="panel ba">
+    <div class="before">
+      <p class="caps">Before</p>
+      <p>Agents tracked each client by memory and habit. Nobody could say for certain which steps were finished, who had done them, or what came next.</p>
     </div>
-    <p class="r">Agents tracked each client by memory and habit. Nobody could say for certain which steps were finished, who had done them, or what came next.</p>
+    <div>
+      <p class="caps">After</p>
+      <ul>
+        <li>No more guessing whether a step was completed.</li>
+        <li>One board shows what is in progress, done and coming up.</li>
+        <li>Everyone can see who handled each step.</li>
+      </ul>
+    </div>
   </div>
-  <dl class="nums">
+</section>
+
+<section class="wrap row">
+  <h3>By the numbers</h3>
+  <dl class="panel nums">
     <div><dt>5</dt><dd>transaction phases on one board</dd></div>
     <div><dt>30</dt><dd>board automations</dd></div>
     <div><dt>3</dt><dd>linked boards</dd></div>
-    <div><dt>40+</dt><dd>contract fields captured by one form</dd></div>
+    <div><dt>40+</dt><dd>contract fields in one form</dd></div>
   </dl>
 </section>
 
-<style>
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
-.flow li{counter-increment:step;background:var(--oat);border-radius:6px;padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;font-size:1rem;line-height:1.55}
-.flow li::before{content:counter(step);font:300 1.75rem/1 var(--serif);color:var(--spice)}
-.flow b{font:400 1.3rem/1.25 var(--serif)}
-@media (max-width:760px){.flow{grid-template-columns:1fr 1fr}}
-@media (max-width:440px){.flow{grid-template-columns:1fr}}
-</style>
-<section class="wrap block">
-  <h2>How it works</h2>
-  <ol class="flow">
+<section class="wrap row">
+  <h3>How it works</h3>
+  <ol class="panel flow">
     <li><b>Sierra CRM</b>An agent tags a lead.</li>
-    <li><b>Cron job</b>A scheduled check finds the tag and creates the client on the board, without duplicates.</li>
-    <li><b>monday.com</b>The client gets the buyer or seller checklist for its phase.</li>
-    <li><b>Zapier</b>An agent marks a step Send, and the branded email goes to the client.</li>
+    <li><b>Cron job</b>A scheduled check finds the tag and adds the client to the board.</li>
+    <li><b>monday.com</b>The client gets the right buyer or seller checklist.</li>
+    <li><b>Zapier</b>An agent marks a step Send and the branded email goes out.</li>
   </ol>
 </section>
 
-<style>
-.built{margin:0;display:flex;flex-direction:column;border-top:1px solid var(--line)}
-.built div{display:grid;grid-template-columns:17rem 1fr;gap:2rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
-.built dt{font:400 1.3rem/1.3 var(--serif)}
-.built dd{margin:0;max-width:54ch}
-@media (max-width:760px){.built div{grid-template-columns:1fr;gap:.4rem}}
-.tracker{background:var(--oat);border-radius:6px;padding:1.5rem;display:flex;flex-direction:column;gap:1.1rem;max-width:34rem}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;font-size:.9rem;font-weight:500}
-.steps div{display:flex;flex-direction:column;gap:.6rem}
-.steps i{height:6px;border-radius:3px;background:var(--paper)}
-.steps .done i{background:var(--olive)}
-.steps .now i{background:var(--spice)}
-.cap{font-size:.85rem;color:var(--stone)}
-</style>
-<section class="wrap block">
-  <h2>What I built</h2>
-  <dl class="built">
-    <div><dt>One transaction board</dt><dd>Every client moves through Pre-Contract, Active, Mutual, Closed and Archived, with an agent owner, an operations owner and an at-risk flag.</dd></div>
-    <div><dt>Buyer and seller checklists</dt><dd>Each stage has its own template of tagged steps, such as calls, emails, client videos, paperwork and listing prep, copied onto every new client.</dd></div>
-    <div><dt>Send-from-the-board emails</dt><dd>Zapier holds the email templates. Setting a step to Send fills the template with board and CRM data and delivers it in the team's branding, with a visual milestone tracker.</dd></div>
-    <div><dt>A mutual acceptance intake form</dt><dd>One form captures the contract dates, including inspection, appraisal, financing, earnest money and closing, then writes them to the transaction and reports any errors.</dd></div>
-    <div><dt>A partner directory</dt><dd>Lenders, title, escrow and cooperating agents live on their own board and link to each deal, so emails reach and copy the right people.</dd></div>
+<section class="wrap row">
+  <h3>What I built</h3>
+  <dl class="panel built">
+    <div><dt>Transaction board</dt><dd>Every client moves through five phases, with clear owners and an at-risk flag.</dd></div>
+    <div><dt>Buyer and seller checklists</dt><dd>A template of steps for each stage, copied onto every new client.</dd></div>
+    <div><dt>Send-from-the-board emails</dt><dd>Branded emails with a visual milestone tracker, filled in from board and CRM data.</dd></div>
+    <div><dt>Mutual acceptance form</dt><dd>One form captures every contract date and writes it to the deal.</dd></div>
+    <div><dt>Partner directory</dt><dd>Lenders, title, escrow and co-op agents linked to each deal, so emails copy the right people.</dd></div>
   </dl>
-  <div class="tracker">
-    <div class="steps">
-      <div class="done"><i></i>Active</div>
-      <div class="now"><i></i>Mutual</div>
-      <div><i></i>Closed</div>
-    </div>
-    <span class="cap">An illustration of the milestone tracker idea, not the client's email.</span>
-  </div>
 </section>
-
-<style>
-.changed{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
-.changed li{font:300 1.5rem/1.3 var(--serif);border-top:1px solid var(--char);padding-top:1.1rem}
-@media (max-width:760px){.changed{grid-template-columns:1fr;gap:1.5rem}}
-</style>
-<section class="wrap block">
-  <h2>What changed</h2>
-  <ul class="changed">
-    <li>No more guessing whether a step was completed.</li>
-    <li>One board shows what is in progress, done and coming up.</li>
-    <li>Everyone can see who handled each step.</li>
-  </ul>
-</section>
+<div class="wrap"><div class="endcase"></div></div>
 
 <style>
 .olive{background:var(--olive);color:var(--paper)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
 .two > div{display:flex;flex-direction:column;gap:1.25rem}
 .chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
 .chips li{border:1px solid rgba(252,250,246,.5);border-radius:3px;padding:.35rem .8rem;font-size:.95rem}
@@ -195,7 +195,7 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
 </section>
 
 <style>
-.contact{align-items:center;text-align:center;padding-top:5.5rem;padding-bottom:6rem}
+.contact{align-items:center;text-align:center;padding-top:4rem;padding-bottom:4.5rem}
 .contact h2{font-size:clamp(2.2rem,6vw,3.25rem)}
 .contact .mail{font:300 clamp(1.3rem,4.5vw,1.9rem)/1.2 var(--serif);overflow-wrap:anywhere}
 </style>
