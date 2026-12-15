@@ -39,7 +39,8 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
 <header class="wrap top">
   <a class="mark" href="#top">Chung Aro</a>
   <nav class="caps" aria-label="Sections">
-    <a class="opt" href="#work">Case study</a>
+    <a class="opt" href="#work">Case studies</a>
+    <a class="opt" href="#experience">Experience</a>
     <a class="opt" href="#skills">Skills</a>
     <a href="https://www.linkedin.com/in/chungaro">LinkedIn</a>
     <a href="#contact">Contact</a>
@@ -64,7 +65,7 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
     <div class="words">
       <p class="caps hi">Project and operations coordinator and workflow builder</p>
       <h1>I map how a team really works, then build the system that runs it.</h1>
-      <p>I'm Chung. I've spent 6 years in real estate operations and transaction coordination. My tools are ClickUp, monday.com, Notion, Zapier and AI. Watching a workflow come together piece by piece feels like completing a puzzle, with a finished piece of art at the end. I like handing people something they can see and trust.</p>
+      <p>I'm Chung. I've spent 6 years in real estate, nearly 5 of them in operations and transaction coordination. My tools are ClickUp, monday.com, Notion, Zapier and AI. Watching a workflow come together piece by piece feels like completing a puzzle, with a finished piece of art at the end. I like handing people something they can see and trust.</p>
       <div class="acts caps">
         <a class="btn" href="#contact">Get in touch</a>
         <a class="btn ghost" href="#work">See my work</a>
@@ -76,7 +77,7 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
     </div>
   </div>
 </section>
-<p class="strip" style="max-width:none">Open to project coordinator, workflow implementation and operations roles. Based in Greater Seattle, happy to work remotely.</p>
+<p class="strip" style="max-width:none">Open to implementation, onboarding, project coordinator and operations roles. Based in Greater Seattle, happy to work remotely.</p>
 
 <style>
 .case{padding-top:4rem;padding-bottom:1.5rem;display:flex;flex-direction:column;gap:.75rem}
@@ -114,9 +115,14 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
 .built dd{margin:0}
 @media (max-width:620px){.built div{grid-template-columns:1fr;gap:.2rem}}
 .endcase{border-top:1px solid var(--line);padding-bottom:2.5rem}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.shots figure{margin:0;display:flex;flex-direction:column;gap:.6rem}
+.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+.shots figcaption{font-size:.92rem;line-height:1.4;color:var(--stone)}
+@media (max-width:620px){.shots{grid-template-columns:1fr}}
 </style>
 <section class="wrap case" id="work">
-  <p class="caps">Case study</p>
+  <p class="caps">Case study 1 &middot; Client project, launched March 2026</p>
   <h2>A lead-to-close operating system for a real estate team</h2>
 </section>
 
@@ -125,7 +131,7 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
   <div class="panel ba">
     <div class="before">
       <p class="caps">Before</p>
-      <p>Agents tracked each client by memory and habit. Nobody could say for certain which steps were finished, who had done them, or what came next.</p>
+      <p>The team tracked each client in a spreadsheet, filled in by hand, and sent every update email manually. Nobody could say for certain which steps were finished, who had done them, or what came next.</p>
     </div>
     <div>
       <p class="caps">After</p>
@@ -133,6 +139,7 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
         <li>No more guessing whether a step was completed.</li>
         <li>One board shows what is in progress, done and coming up.</li>
         <li>Everyone can see who handled each step.</li>
+        <li>Clients get the team's first branded milestone emails, sent from the board.</li>
       </ul>
     </div>
   </div>
@@ -149,6 +156,16 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
 </section>
 
 <section class="wrap row">
+  <h3>Since launch</h3>
+  <dl class="panel nums">
+    <div><dt>14</dt><dd>transactions run to closing, March to December 2026</dd></div>
+    <div><dt>$14.6M</dt><dd>in contract value carried by the system</dd></div>
+    <div><dt>8</dt><dd>branded milestone emails sent to clients</dd></div>
+    <div><dt>9</dt><dd>SOPs written for the team</dd></div>
+  </dl>
+</section>
+
+<section class="wrap row">
   <h3>How it works</h3>
   <ol class="panel flow">
     <li><b>Sierra CRM</b>An agent tags a lead.</li>
@@ -159,13 +176,75 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
 </section>
 
 <section class="wrap row">
+  <h3>From the launch deck</h3>
+  <div class="shots">
+    <figure><img src="deck-lifecycle.jpg" alt="Slide showing the transaction lifecycle: pre-contract, active, mutual escrow and closed, with the automation that runs at each phase" loading="lazy"><figcaption>The transaction lifecycle I presented to the team at launch.</figcaption></figure>
+    <figure><img src="deck-platform.jpg" alt="Slide with a table of each platform, what the team does in it and what it automates" loading="lazy"><figcaption>What the team does in each tool, and what the system does for them.</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap row">
   <h3>What I built</h3>
   <dl class="panel built">
     <div><dt>Transaction board</dt><dd>Every client moves through five phases, with clear owners and an at-risk flag.</dd></div>
     <div><dt>Buyer and seller checklists</dt><dd>A template of steps for each stage, copied onto every new client.</dd></div>
     <div><dt>Send-from-the-board emails</dt><dd>Branded emails with a visual milestone tracker, filled in from board and CRM data.</dd></div>
     <div><dt>Mutual acceptance form</dt><dd>One form captures every contract date and writes it to the deal.</dd></div>
+    <div><dt>Deadline calculator</dt><dd>The form sets each escrow deadline in business days, skipping weekends and federal holidays.</dd></div>
     <div><dt>Partner directory</dt><dd>Lenders, title, escrow and co-op agents linked to each deal, so emails copy the right people.</dd></div>
+  </dl>
+</section>
+
+<section class="wrap row">
+  <h3>How I rolled it out</h3>
+  <dl class="panel built">
+    <div><dt>Testing</dt><dd>I tested every automation with a test client before the team touched it.</dd></div>
+    <div><dt>Documentation</dt><dd>I wrote 9 SOPs and a troubleshooting guide covering each step, from starting a transaction to fixing a missed email.</dd></div>
+    <div><dt>Training</dt><dd>I presented the system to the team's agents, coordinators and operations staff at launch.</dd></div>
+    <div><dt>Built with AI</dt><dd>The custom scripts were built with AI assistance from Claude and ChatGPT.</dd></div>
+  </dl>
+</section>
+<div class="wrap"><div class="endcase"></div></div>
+
+<section class="wrap case" id="work2">
+  <p class="caps">Case study 2 &middot; In-house, 2022 to 2026</p>
+  <h2>One live view of every file for a 4-person real estate team</h2>
+</section>
+
+<section class="wrap row">
+  <h3>Before and after</h3>
+  <div class="panel ba">
+    <div class="before">
+      <p class="caps">Before</p>
+      <p>Open files lived on a whiteboard and in spreadsheets that I updated by hand. Agents texted and called to ask where each file stood, and answers to routine questions lived in people's heads.</p>
+    </div>
+    <div>
+      <p class="caps">After</p>
+      <ul>
+        <li>A ClickUp workspace shows what has been done on every file and what comes next.</li>
+        <li>Status check-ins stopped, which freed agents for lead generation.</li>
+        <li>A Notion knowledge base gives the team one place to look.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap row">
+  <h3>By the numbers</h3>
+  <dl class="panel nums">
+    <div><dt>110</dt><dd>transactions managed from signed contract to closing</dd></div>
+    <div><dt>9</dt><dd>open at once in the busiest month</dd></div>
+    <div><dt>7</dt><dd>SOPs in the knowledge base</dd></div>
+    <div><dt>~2 hrs</dt><dd>of admin work saved each week</dd></div>
+  </dl>
+</section>
+
+<section class="wrap row">
+  <h3>What I built and ran</h3>
+  <dl class="panel built">
+    <div><dt>ClickUp workspace</dt><dd>Templates and automations for every file, including custom automations hosted on Render.</dd></div>
+    <div><dt>Notion knowledge base</dt><dd>7 SOPs, a vendor directory, a resource hub and a referral directory of partner agents.</dd></div>
+    <div><dt>Deadline and compliance checks</dt><dd>I tracked every contract deadline, flagged terms at risk of default before they came due, and audited each file for required forms.</dd></div>
   </dl>
 </section>
 <div class="wrap"><div class="endcase"></div></div>
@@ -183,15 +262,27 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
     <div>
       <h2>What I work with</h2>
       <ul class="chips">
-        <li>ClickUp</li><li>monday.com</li><li>Notion</li><li>Zapier</li><li>Sierra Interactive CRM</li><li>Cron jobs</li><li>Forms and formulas</li><li>Workflow mapping</li><li>AI-assisted building</li><li>Branded email design</li><li>Business administration</li>
+        <li>ClickUp</li><li>monday.com</li><li>Notion</li><li>Zapier</li><li>Sierra Interactive CRM</li><li>Render</li><li>Cron jobs</li><li>Forms and formulas</li><li>Workflow mapping</li><li>AI-assisted building</li><li>Branded email design</li><li>SOP writing</li><li>User training</li><li>Microsoft Office</li><li>Google Workspace</li><li>QuickBooks Online</li>
       </ul>
       <p>Self-taught in automation, and finishing a degree in Business Administration.</p>
     </div>
     <div>
       <h2>What I'm looking for</h2>
-      <p>Project coordinator, workflow implementation and operations roles where I help people adopt a tool and build their workflows with them. I'm drawn to startups with a mission in health or ministry, and I work well remotely.</p>
+      <p>Implementation, onboarding, project coordinator and operations roles where I help people adopt a tool and build their workflows with them. I work well remotely.</p>
     </div>
   </div>
+</section>
+
+<style>
+.exp{margin:0}
+</style>
+<section class="wrap block" id="experience">
+  <h2>Experience</h2>
+  <dl class="panel built exp">
+    <div><dt>2026 to present</dt><dd><b>Workflow Consultant and Transaction Coordinator (Freelance), TC Simple.</b> Built and launched a client's lead-to-close system, and coordinate transactions for 2 real estate teams in under 2 hours a week.</dd></div>
+    <div><dt>2022 to 2026</dt><dd><b>Operations Specialist and Transaction Coordinator, Vannoy Homes.</b> Managed 110 transactions and ran daily operations for a 4-person team.</dd></div>
+    <div><dt>2020 to present</dt><dd><b>Real Estate Agent, Keller Williams Realty.</b> Closed about $5 million in sales volume as an independent agent before moving into operations.</dd></div>
+  </dl>
 </section>
 
 <style>
