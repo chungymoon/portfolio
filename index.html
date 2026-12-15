@@ -49,11 +49,12 @@ a:focus-visible{outline:2px solid var(--spice);outline-offset:4px}
 
 <style>
 .hero{background:var(--oat)}
-.hero .in{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center;padding-top:3rem;padding-bottom:3rem}
-.hero .words{display:flex;flex-direction:column;gap:1.4rem;align-items:flex-start}
+.hero .in{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center;padding-top:3.5rem;padding-bottom:3.5rem}
+.hero .words{display:flex;flex-direction:column;gap:1.4rem;align-items:center;text-align:center}
+.hero h1{max-width:30ch}
 .hero h1{font-size:clamp(2.1rem,5.2vw,3.25rem)}
 .hero .hi{color:var(--olive)}
-.hero .acts{display:flex;flex-wrap:wrap;gap:.75rem;padding-top:.5rem}
+.hero .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;padding-top:.5rem}
 .photo{position:relative;aspect-ratio:1/1;width:11rem;max-width:100%;justify-self:end;border-radius:50%;box-shadow:0 0 0 5px var(--paper);background:var(--paper);overflow:hidden;display:grid;place-items:center}
 .photo span{font:300 2.4rem/1 var(--serif);color:var(--olive)}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.34)}
